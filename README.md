@@ -6,6 +6,7 @@ against **real SPX and SPY option quotes** and **ten years of S&P 500, VIX and T
 
 Every model is checked twice: against a textbook or closed-form answer in the unit tests (60 tests), and against
 the market.
+"Data snapshot from Yahoo Finance (14 Dec 2026), included for reproducibility only."
 
 ## Results
 
