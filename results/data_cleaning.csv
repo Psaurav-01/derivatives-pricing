@@ -1,0 +1,30 @@
+chain,step,removed,rows_left
+SPX chain (European),raw quotes,,2593
+SPX chain (European),bid = 0,187.0,2406
+SPX chain (European),ask <= bid,40.0,2366
+SPX chain (European),spread > 25% of mid,45.0,2321
+SPX chain (European),expired,0.0,2321
+SPX chain (European),ask below no-arbitrage floor,45.0,2276
+SPX chain (European),not monotone in strike,16.0,2260
+SPX chain (European),not convex in strike,119.0,2141
+SPX chain (European),flag only: last trade before valuation day,0.0,624
+SPX chain (European),calendar: total variance falls with maturity (grid points checked),0.0,145
+SPY chain (American),raw quotes,,2558
+SPY chain (American),bid = 0,292.0,2266
+SPY chain (American),ask <= bid,1.0,2265
+SPY chain (American),spread > 10% of mid,382.0,1883
+SPY chain (American),expired,0.0,1883
+SPY chain (American),ask below no-arbitrage floor,37.0,1846
+SPY chain (American),not monotone in strike,90.0,1756
+SPY chain (American),not convex in strike,83.0,1673
+SPY chain (American),calendar: shorter expiry bid above longer ask,2.0,1671
+SPY chain (American),flag only: last trade before valuation day,0.0,778
+history,trading days,,2752
+history,duplicate dates,,0
+history,weekdays with no data (market holidays),,103
+history,largest SPX daily move % (real: 16 Mar 2020),,12.77
+history,SPY/SPX ratio min (split check),,0.09913
+history,SPY/SPX ratio max (split check),,0.10054
+history,SPY dividends in sample,,43
+history,VIX range,,9.14 to 82.69
+history,13w T-bill range %,,-0.105 to 5.348

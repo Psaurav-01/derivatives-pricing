@@ -1,0 +1,13 @@
+check,value
+vols computed,1833.0
+Newton ms per option,0.944
+Brent ms per option,1.539
+Newton median iterations,5.0
+Brent fallbacks,36.0
+"call-put vol gap, median bp (|k|<=5%)",9.54
+"call-put vol gap, 90th pct bp",32.3
+VIX rebuilt from chain %,22.04
+VIX close %,23.25
+30-day ATM vol %,18.7
+"Yahoo IV minus ours, median vol pts",2.72
+skew decay exponent alpha (skew ~ T^-alpha),0.339

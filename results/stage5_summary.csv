@@ -1,0 +1,23 @@
+,value
+trades (monthly),131
+period,2016-01-04 to 2026-12-02
+mean VIX at sale %,18.49
+mean realised vol over trade %,14.95
+months where VIX > realised %,83.2
+"mean P&L, % of premium",18.9
+"median P&L, % of premium",22.7
+hit rate %,80.9
+"mean P&L, bp of spot",37.8
+annualised Sharpe (daily hedge),2.19
+ATM-proxy run (vol = 0.80 x VIX): mean P&L bp of spot,-2.2
+ATM-proxy run: hit rate %,58.8
+ATM-proxy run: annualised Sharpe,-0.14
+std of P&L bp: daily hedge,59.8
+std of P&L bp: weekly hedge,83.2
+std of P&L bp: unhedged,253.1
+R^2 of P&L on (implied^2 - realised^2),0.51
+worst month,2020-03-02 (-287 bp; VIX 33.4 vs realised 95.4)
+daily obs: VIX vs next-30d realised,2731
+daily obs: VIX > realised %,83.6
+mean variance risk premium (VIX - realised) vol pts,3.62
+median variance risk premium vol pts,4.69

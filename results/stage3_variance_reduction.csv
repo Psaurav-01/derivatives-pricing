@@ -1,0 +1,7 @@
+product,method,price,std_error,error_vs_exact,seconds,variance_reduction_x,paths_for_same_accuracy_as_100k_plain
+"SPX European call, 63d ATM",Plain MC,220.22009,1.06756,-0.22991,0.00444,1.0,100000
+"SPX European call, 63d ATM",Antithetic,221.06032,0.8104,0.61032,0.00258,1.73533,57626
+"SPX European call, 63d ATM",Control variate (stock),220.48473,0.52697,0.03473,0.0041,4.10408,24366
+"SPX European call, 63d ATM",Antithetic + control,220.719,0.26267,0.269,0.00258,16.51785,6054
+"SPX arithmetic Asian call, 63d ATM, daily avg",Plain MC,115.68824,0.5888,,0.10653,1.0,100000
+"SPX arithmetic Asian call, 63d ATM, daily avg",Control variate (geometric Asian),115.86483,0.0065,,0.14225,8211.68179,12

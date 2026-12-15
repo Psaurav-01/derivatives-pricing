@@ -1,0 +1,6 @@
+numpy
+scipy
+pandas
+matplotlib
+pytest
+yfinance  # only for scripts/fetch_options.py

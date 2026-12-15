@@ -1,0 +1,13 @@
+[project]
+name = "derivative-pricing"
+version = "0.1.0"
+description = "European and American option pricing: Black-Scholes, binomial trees, Monte Carlo, implied volatility"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
