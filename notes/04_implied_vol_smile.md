@@ -41,11 +41,3 @@ The 1/K² weights put the most weight on low strikes, which carry the highest vo
 The VIX gap of 1.2 points comes from two sources: (1) Yahoo lists fewer far-OTM strikes than Cboe uses, and the formula is
 very sensitive to the deep put wing; (2) the quotes and the VIX close are not from exactly the same moment
 (the same ~40-point timing offset seen in Stage 1b).
-
-## Interview questions
-
-1. What is implied volatility, and why is it not a forecast of future volatility?
-2. Why does the SPX have a downward skew? Why didn't it before 1987?
-3. Why must the call and put at the same strike and expiry have the same implied vol? What does a gap tell you?
-4. How does skew change with maturity, and why?
-5. How is VIX calculated, and why is it usually above ATM implied vol?

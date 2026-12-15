@@ -34,11 +34,3 @@ price it on a 300-step tree with SPY's projected quarterly dividends (1.99 on 18
 * Short-dated ITM calls carry about $1.40 of early-exercise value from the 18 Dec dividend.
 * Known bias: calls come out about $0.45 to $0.80 low at every strike, most likely because of a slightly low SPY spot
   from weekend quotes, or SPX vol sitting slightly below SPY vol.
-
-## Interview questions
-
-1. Why is it never optimal to exercise an American call early on a non-dividend-paying stock? When does that change?
-2. Derive the risk-neutral probability in a CRR tree. What happens if p falls outside (0, 1)?
-3. Why does the CRR price zigzag as N increases, and how would you fix it?
-4. How would you handle a discrete cash dividend in a tree? What goes wrong if you just subtract D from every node?
-5. Put-call parity is an equality for European options. What does it become for American options?

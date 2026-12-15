@@ -34,20 +34,12 @@ Exceptions to "theta is negative" are a deep in-the-money European put (waiting 
 **How the code is checked** (`tests/test_black_scholes.py`, 24 tests):
 Hull Ex. 15.6 (4.76 / 0.81), parity to 1e-10 across 18 cases, no-arbitrage bounds, and every Greek against a central finite-difference bump.
 
-## Interview questions
-
-1. Why are gamma and vega the same for a call and a put with the same strike and expiry? Derive it from put-call parity.
-2. What do N(d1) and N(d2) mean? Which one is the probability of exercise, and under which measure?
-3. Can theta be positive? Give an example.
-4. You are long a delta-hedged ATM straddle. Realised vol is 25% and implied vol was 20%. Did you make or lose money, and which Greeks explain it?
-5. Where does gamma peak, as a function of spot and of time to expiry? Why does that matter for a dealer hedging near expiry?
-
 ---
 
 # Stage 1b: Black-Scholes against real SPX quotes
 
 **Data.** Yahoo Finance snapshot of the SPX option chain at the Fri 11 Dec 2026 close
-(8 expiries, 10 days to 1 year, 2,321 two-sided quotes after cleaning), VIX close 23.25%,
+(8 expiries, 10 days to 1 year, 2,141 quotes after cleaning; see notes/00_data_and_cleaning.md), VIX close 23.25%,
 13-week T-bill 4.245%. Script: `scripts/stage1_real_data.py`.
 
 **Forward from parity, no model.** Long call + short put at strike K pays S_T − K in every
@@ -61,10 +53,3 @@ at the close. This is why desks price off the parity forward, not the printed sp
 It underprices 10%-OTM puts by up to 90% at short maturities ($0.39 vs $3.77 at 10 days).
 VIX sits above ATM vol because it is the 30-day variance-swap rate, built from the whole strip of OTM
 options weighted by 1/K². The low-strike puts carry the most weight and the highest vols (the skew).
-
-## Interview questions (1b)
-
-1. How would you get the forward and the discount rate from an option chain without a model?
-2. Why might the parity-implied rate differ from the T-bill yield?
-3. Why is VIX usually above ATM implied vol, and when could it be below?
-4. Why is the parity regression not exact for SPY options, while it is for SPX?

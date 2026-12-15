@@ -71,7 +71,7 @@ src/pricing/
   hedging.py         discrete delta-hedging of a short option
 scripts/             fetch data, one script per stage, run_all.py
 tests/               60 unit tests (pytest)
-notes/               concept notes and interview questions per stage
+notes/               concept notes per stage
 results/             CSV outputs     figures/   charts
 data/raw/            the market-data snapshot
 ```

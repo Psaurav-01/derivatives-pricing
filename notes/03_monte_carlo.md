@@ -35,11 +35,3 @@ regression rule is slightly suboptimal.
 LSM vs the Stage 2 tree on real SPY puts (98 days, vols from the SPX smile, dividends included):
 the agreement is within $0.04 at every strike, inside 1 standard error. Deep ITM (785 strike), both give 79.9
 against a market of 77.90/81.78, while the European price is 74.7.
-
-## Interview questions
-
-1. How does Monte Carlo error scale with the number of paths? With the number of assets?
-2. Why do antithetic variates work, and when can they fail to help?
-3. Derive the optimal control-variate coefficient. What variance reduction do you get for correlation ρ?
-4. Why is the geometric Asian such a good control for the arithmetic Asian?
-5. Explain Longstaff-Schwartz. Why is it biased low, and how would you get an upper bound?

@@ -42,11 +42,3 @@ hedge interval grows (∝ √Δt). Weekly hedging is not "worse on average", it 
 at a realistic ATM vol earned roughly nothing over ten years. The premium is concentrated in the OTM puts, which is the
 skew from Stage 4. To harvest it you have to sell the wings (or a variance swap), and that is exactly where the crash risk
 (March 2020) sits. The ATM-proxy ratio is from one day, so treat it as an illustration, not a precise estimate.
-
-## Interview questions
-
-1. You sell an option and delta-hedge it. What is your P&L driven by? Write the formula.
-2. What is the variance risk premium, and why does it exist?
-3. Why does hedging less often not change the expected P&L, but increase its variance?
-4. Why is selling ATM options at VIX not a fair backtest? Where does the variance risk premium actually live?
-5. What happened to short-vol strategies in Feb 2018 and Mar 2020? What risk does a Sharpe ratio miss here?
